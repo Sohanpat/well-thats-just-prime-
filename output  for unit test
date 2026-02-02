@@ -1,0 +1,54 @@
+=== Running Factorizer Unit Tests ===
+
+Testing Edge Cases:
+  ✓ PASS: primeFactors(0) = []
+  ✓ PASS: primeFactors(1) = []
+  ✓ PASS: primeFactors(-5) = []
+  ✓ PASS: primeFactors(-100) = []
+
+Testing Small Prime Numbers:
+  ✓ PASS: primeFactors(2) = [2]
+  ✓ PASS: primeFactors(3) = [3]
+  ✓ PASS: primeFactors(5) = [5]
+  ✓ PASS: primeFactors(7) = [7]
+  ✓ PASS: primeFactors(11) = [11]
+  ✓ PASS: primeFactors(13) = [13]
+  ✓ PASS: primeFactors(17) = [17]
+  ✓ PASS: primeFactors(19) = [19]
+  ✓ PASS: primeFactors(23) = [23]
+
+Testing Composite Numbers:
+  ✓ PASS: primeFactors(6) = [2, 3]
+  ✓ PASS: primeFactors(10) = [2, 5]
+  ✓ PASS: primeFactors(15) = [3, 5]
+  ✓ PASS: primeFactors(30) = [2, 3, 5]
+  ✓ PASS: primeFactors(42) = [2, 3, 7]
+  ✓ PASS: primeFactors(35) = [5, 7]
+
+Testing Powers of Primes:
+  ✓ PASS: primeFactors(4) = [2, 2]
+  ✓ PASS: primeFactors(8) = [2, 2, 2]
+  ✓ PASS: primeFactors(9) = [3, 3]
+  ✓ PASS: primeFactors(27) = [3, 3, 3]
+  ✓ PASS: primeFactors(25) = [5, 5]
+  ✓ PASS: primeFactors(49) = [7, 7]
+
+Testing Larger Numbers:
+  ✓ PASS: primeFactors(100) = [2, 2, 5, 5]
+  ✓ PASS: primeFactors(144) = [2, 2, 2, 2, 3, 3]
+  ✓ PASS: primeFactors(1000) = [2, 2, 2, 5, 5, 5]
+  ✓ PASS: primeFactors(360) = [2, 2, 2, 3, 3, 5]
+  ✓ PASS: primeFactors(997) = [997]
+
+Testing Problem Statement Examples:
+  ✓ PASS: primeFactors(100) = [2, 2, 5, 5]
+  ✓ PASS: primeFactors(35) = [5, 7]
+  ✓ PASS: primeFactors(24) = [2, 2, 2, 3]
+  ✓ PASS: primeFactors(17) = [17]
+
+
+=== Test Summary ===
+Tests Passed: 34
+Tests Failed: 0
+Total Tests: 34
+✓ All tests passed!

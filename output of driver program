@@ -1,0 +1,53 @@
+=== Prime Factorization Calculator ===
+
+Example outputs:
+primeFactors(0) = []
+primeFactors(1) = []
+primeFactors(9) = [3, 3]
+  Verification: 9 = 3 × 3
+primeFactors(10) = [2, 5]
+  Verification: 10 = 2 × 5
+primeFactors(100) = [2, 2, 5, 5]
+  Verification: 100 = 2 × 2 × 5 × 5
+primeFactors(35) = [5, 7]
+  Verification: 35 = 5 × 7
+primeFactors(24) = [2, 2, 2, 3]
+  Verification: 24 = 2 × 2 × 2 × 3
+primeFactors(17) = [17]
+  Verification: 17 = 17
+
+----------------------------------------
+
+Enter a number to factorize (or -1 to quit): -5
+primeFactors(-5) = []
+Enter a number to factorize (or -1 to quit): 0
+primeFactors(0) = []
+Enter a number to factorize (or -1 to quit): 2
+primeFactors(2) = [2]
+  Verification: 2 = 2
+Enter a number to factorize (or -1 to quit): 3
+primeFactors(3) = [3]
+  Verification: 3 = 3
+Enter a number to factorize (or -1 to quit): 13
+primeFactors(13) = [13]
+  Verification: 13 = 13
+Enter a number to factorize (or -1 to quit): 6
+primeFactors(6) = [2, 3]
+  Verification: 6 = 2 × 3
+Enter a number to factorize (or -1 to quit): 10
+primeFactors(10) = [2, 5]
+  Verification: 10 = 2 × 5
+Enter a number to factorize (or -1 to quit): 15
+primeFactors(15) = [3, 5]
+  Verification: 15 = 3 × 5
+Enter a number to factorize (or -1 to quit): 100
+primeFactors(100) = [2, 2, 5, 5]
+  Verification: 100 = 2 × 2 × 5 × 5
+Enter a number to factorize (or -1 to quit): 997
+primeFactors(997) = [997]
+  Verification: 997 = 997
+Enter a number to factorize (or -1 to quit): 1000
+primeFactors(1000) = [2, 2, 2, 5, 5, 5]
+  Verification: 1000 = 2 × 2 × 2 × 5 × 5 × 5
+Enter a number to factorize (or -1 to quit): -1
+Goodbye!
